@@ -1,0 +1,26 @@
+# .NET
+**/bin/
+**/obj/
+*.db
+*.db-shm
+*.db-wal
+
+# Next.js
+frontend/.next/
+frontend/out/
+frontend/node_modules/
+frontend/coverage/
+
+# Local environment and editor files
+.env
+.env.*
+!.env.example
+frontend/.env.local
+frontend/.env.*.local
+backend/Commerce.Api/.env
+backend/Commerce.Api/.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
